@@ -121,8 +121,8 @@
 
 <body>
   <main>
-    <h1>Цветок из букв</h1>
-    <p class="subtitle">Введи текст — он станет цветком</p>
+    <h1>Люблю тебя!</h1>
+    <p class="subtitle">Ты самая красивенькая!</p>
 
     <div class="controls">
       <input
