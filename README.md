@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b14">
-  <title>Цветок из букв</title>
+  <title>ТЫ прекрасна!</title>
 
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
 
