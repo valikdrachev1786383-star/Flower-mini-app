@@ -122,6 +122,7 @@
 <body>
   <main>
     <h1>Люблю тебя!</h1>
+    color: "#FFC0CB"
     <p class="subtitle">Ты самая красивенькая!</p>
 
     <div class="controls">
