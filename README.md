@@ -1,4 +1,3 @@
-<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
@@ -76,7 +75,49 @@
       background: #121320;
       cursor: pointer;
     }
+}, 2400 + 15000);}, 2400 + 15000);
+    }, 500);
 
+    // Лепестки плавно пролетают на фоне
+    function createFallingPetal() {
+      const petal = document.createElement("div");
+      const duration = 7 + Math.random() * 6;
+
+      petal.className = "falling-petal";
+      petal.style.left = `${Math.random() * window.innerWidth}px`;
+      petal.style.animationDuration = `${duration}s`;
+      petal.style.setProperty("--drift", `${(Math.random() - 0.5) * 240}px`);
+      petal.style.transform = `scale(${0.6 + Math.random() * 0.8})`;
+
+      document.body.appendChild(petal);
+      window.setTimeout(() => petal.remove(), duration * 1000);
+    }
+
+    window.setInterval(createFallingPetal, 900);
+  </script>
+</body>
+</html>
+    }, 500);
+
+    // Лепестки плавно пролетают на фоне
+    function createFallingPetal() {
+      const petal = document.createElement("div");
+      const duration = 7 + Math.random() * 6;
+
+      petal.className = "falling-petal";
+      petal.style.left = `${Math.random() * window.innerWidth}px`;
+      petal.style.animationDuration = `${duration}s`;
+      petal.style.setProperty("--drift", `${(Math.random() - 0.5) * 240}px`);
+      petal.style.transform = `scale(${0.6 + Math.random() * 0.8})`;
+
+      document.body.appendChild(petal);
+      window.setTimeout(() => petal.remove(), duration * 1000);
+    }
+
+    window.setInterval(createFallingPetal, 900);
+  </script>
+</body>
+</html>
     button {
       padding: 12px 15px;
       border: 0;
@@ -122,7 +163,7 @@
 <body>
   <main>
     <h1>Люблю тебя!</h1>
-    color: "#FFC0CB"
+   
     <p class="subtitle">Ты самая красивенькая!</p>
 
     <div class="controls">
